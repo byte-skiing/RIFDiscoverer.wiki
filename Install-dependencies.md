@@ -1,8 +1,8 @@
 To make RIFDiscoverer work as intended, you need to install the following dependencies:
 
+- Genymotion Android Emulator
 - Java Development Kit (8u261)
 - Android Source Development Kit
-- Genymotion Android Emulator
 
 In order to make sure you have the right version for each dependency, we prepared the following tutorial.
 
