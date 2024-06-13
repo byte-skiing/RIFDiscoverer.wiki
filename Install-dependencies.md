@@ -8,6 +8,8 @@ In order to make sure you have the right version for each dependency, we prepare
 
 # Genymotion Android Emulator
 
+RIFDiscoverer uses Genymotion Android Emulator with a custom made virtual device image, that support instrumented tests.
+
 ## Android Emulator
 
 1. Download [Genymotion Emulator](https://drive.google.com/file/d/1OvgI9gJIBhvAbZTYxL4nM_dJg-DAh3ED/view?usp=drive_link)
