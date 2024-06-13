@@ -17,4 +17,16 @@ export JAVA_HOME="~/Downloads/Java/jdk-8.0_261/"
 export PATH="$PATH:$JAVA_HOME:$JAVA_HOME/bin"
 ```
 
-To make these variables permanent, in Linux distros and MacOS, you can also add them to your `.bashrc` or `.zshrc` file.
+To make these variables permanent, in Linux distros and MacOS, you can also add them to your `.bashrc` or `.zshrc` file. In order to make sure the variables are set, close your terminal and reopen. After that, type `echo $JAVA_HOME` and we expect the path to be set.
+
+# Android Source Development Kit
+
+Download [Android SDK](https://drive.google.com/file/d/1KwvegqunrO_x1-CXSz2C_quzXAuXukId/view?usp=drive_link) and extract it's contents in a folder that you choose. Type the following commands in your terminal to add these variables to your OS path.
+
+```
+export PATH="$PATH:~/Downloads/Android/Sdk/tools/"
+export PATH="$PATH:~/Downloads/Android/Sdk/tools/bin/"
+export PATH="$PATH:~/Downloads/Android/Sdk/platform-tools/"
+export PATH="$PATH:~/Downloads/Android/Sdk/build-tools/29.0.3/"
+export ANDROID_HOME="~/Downloads/Android/Sdk/"
+```
