@@ -6,6 +6,33 @@ To make RIFDiscoverer work as intended, you need to install the following depend
 
 In order to make sure you have the right version for each dependency, we prepared the following tutorial.
 
+# Genymotion Android Emulator
+
+## Android Emulator
+
+1. Download [Genymotion Emulator](https://drive.google.com/file/d/1OvgI9gJIBhvAbZTYxL4nM_dJg-DAh3ED/view?usp=drive_link)
+2. Extract the contents of the zip file and move extracted files to `/opt/genymobile`.
+
+With that, your Genymotion Emulator should be installed. But we still need the emulator images that support our instrumented tests.
+
+## Device Image
+
+1. Create and login to the following user in you machine:
+```
+user: testuser
+password: testuser
+```
+2. Create the folder `/home/testuser/.Genymobile`
+3. Download our [Genymobiles](https://drive.google.com/file/d/1Afgd1UvGYT5TQvcQuXgkP9DDk0vQCb3x/view?usp=drive_link)
+4. Copy the contents of GenymobileImages to `.Genymobile`
+
+After that, use the following commands to test if emulator and images were installed correctly:
+````
+cd /opt/genymobile/genymotion # Go to Genymotion folder
+./genyshell -c "devices list" # List all available virtual devices
+./player --vm-name "Samsung A50" # Start emulator with installed image
+````
+
 # Java Development Kit
 
 Download the [JDK (8u261)](https://drive.google.com/file/d/1PbsC3sW7ohYTB4aUEyaspE3b5xVbfAts/view?usp=drive_link
@@ -30,3 +57,4 @@ export PATH="$PATH:~/Downloads/Android/Sdk/platform-tools/"
 export PATH="$PATH:~/Downloads/Android/Sdk/build-tools/29.0.3/"
 export ANDROID_HOME="~/Downloads/Android/Sdk/"
 ```
+
